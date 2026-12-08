@@ -1,0 +1,17 @@
+{
+  "description": "Deterministic BTC-quoted trend bot for make.fun's BTC Ledger bounty (btc-ledger/v1): starts with 1 BTC of paper money, trades ETH, SOL and RAY against BTC on 15-minute candles, 0.3% fee per trade.",
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "main": "main.ts",
+  "name": "btc-ledger-bot",
+  "scripts": {
+    "start": "node main.ts",
+    "test": "node --test test/test.js",
+    "grade-local": "node ../kit-btc-ledger/cli/makefun.mjs grade-local --kit ../kit-btc-ledger --bot . --driver process --worktree",
+    "check": "node ../kit-btc-ledger/cli/makefun.mjs check --kit ../kit-btc-ledger --repo . --worktree"
+  },
+  "version": "1.0.0",
+  "type": "module"
+}
